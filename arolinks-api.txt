@@ -1,0 +1,4 @@
+AroLinks API Configuration
+==========================
+API Token: 5fb1ece6613601ce683a7ead27c073faf53ceea2
+Endpoint: https://arolinks.com/api?api=5fb1ece6613601ce683a7ead27c073faf53ceea2&url=yourdestinationlink.com&alias=CustomAlias
